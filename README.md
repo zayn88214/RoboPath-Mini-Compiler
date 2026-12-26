@@ -1,8 +1,10 @@
 # RoboPath — Mini Compiler & 3D Robot IDE
 
+[![CI](https://github.com/zayn88214/RoboPath-Mini-Compiler/actions/workflows/ci.yml/badge.svg)](https://github.com/zayn88214/RoboPath-Mini-Compiler/actions/workflows/ci.yml)
 ![.NET 10](https://img.shields.io/badge/.NET-10.0-512BD4?logo=dotnet&logoColor=white)
 ![Windows Forms](https://img.shields.io/badge/UI-Windows%20Forms%20(Pseudo--3D)-0078D4)
 ![Tests](https://img.shields.io/badge/MSTest-33%2F33%20Passing-10B981)
+[![License: MIT](https://img.shields.io/badge/License-MIT-F59E0B.svg)](LICENSE)
 
 An educational **5-phase mini compiler** and interactive **10×10 pseudo-3D robot movement IDE** built in **C# (.NET 10 Windows Forms)**. Write RoboPath programs, inspect every compiler stage live (Tokens, AST, Symbol Table, Three-Address Code), toggle optional TAC optimization, and watch execution animate step-by-step across customizable 3D mazes.
 
