@@ -1,0 +1,29 @@
+# Build artifacts
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+TestResults/
+*.trx
+*.coverage
+
+# Visual Studio / IDE user files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.cache
+
+# Temporary / OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.tmp
+*.log
+*.swp
+
+# Excluded report PDFs
+RoboPath_Project_Report*.pdf
+

@@ -1,0 +1,6 @@
+// Invalid RoboPath Program: Semantic Errors Showcase
+int count = 2;
+int count = 5;
+undeclaredVar = count + 1;
+step(wall_ahead);
+step(12);

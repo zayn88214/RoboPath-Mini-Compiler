@@ -1,0 +1,10 @@
+// Valid RoboPath Program: Square Patrol & Paint
+int side = 4;
+int corners = 0;
+
+while (corners < 4) {
+    paint;
+    step(side);
+    turn left;
+    corners = corners + 1;
+}

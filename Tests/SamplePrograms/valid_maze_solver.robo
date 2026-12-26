@@ -1,0 +1,22 @@
+// Valid RoboPath Program: Sensor-Driven Maze Navigation
+int mode = 0;
+
+while (!on_goal) {
+    paint;
+    if (!wall_ahead) {
+        step(1);
+    } else if (mode == 0) {
+        turn left;
+        mode = 1;
+    } else if (mode == 1) {
+        turn left;
+        mode = 2;
+    } else if (mode == 2) {
+        turn right;
+        mode = 3;
+    } else {
+        turn right;
+        mode = 0;
+    }
+}
+paint;
